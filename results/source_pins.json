@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "01_wolf_howl",
+    "wav_file": "docs/audio/01_wolf_howl.wav",
+    "source_title": "File:Wolf howls.ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWolf%20howls.ogg",
+    "license": "Public domain",
+    "original_sha256": "98129d715778d3a46476784090d92c1ff3a74957838ec88de187d6ab603188fd",
+    "slice_start_sec": 0.0,
+    "slice_dur_sec": 5.5,
+    "wav_sha256": "bc2f16697de3c7f3905fc0c88bd5e4c927650152c40802f36f5adf617dd8044f"
+  },
+  {
+    "slug": "02_cicada_orni",
+    "wav_file": "docs/audio/02_cicada_orni.wav",
+    "source_title": "File:Cicada orni (Singing).ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACicada%20orni%20%28Singing%29.ogg",
+    "license": "CC BY-SA 2.5",
+    "original_sha256": "38a6dc31bae1de0dcf0dfa50439fcb4daa1655fb57afeccaf539c4d7aaf0d848",
+    "slice_start_sec": 12.5,
+    "slice_dur_sec": 5.5,
+    "wav_sha256": "a7a26173b442288bad25692c7c2e8cda3959df7cc57b69db7736555ed592f0cb"
+  },
+  {
+    "slug": "03_humpback_whale",
+    "wav_file": "docs/audio/03_humpback_whale.wav",
+    "source_title": "File:Humpbackwhale2.ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHumpbackwhale2.ogg",
+    "license": "CC0",
+    "original_sha256": "cf05e8aa82b3e0296a6fa83a464ee179a8c0e462270493d35af4019c545d5f04",
+    "slice_start_sec": 28.0,
+    "slice_dur_sec": 5.5,
+    "wav_sha256": "5a323a82fe2144f8c694faba47cd086f5af1aa1d8747016427ccc934ad12c90f"
+  },
+  {
+    "slug": "04_hermit_thrush",
+    "wav_file": "docs/audio/04_hermit_thrush.wav",
+    "source_title": "File:Catharus guttatus - Hermit Thrush XC130244.ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACatharus%20guttatus%20-%20Hermit%20Thrush%20XC130244.ogg",
+    "license": "CC BY-SA 3.0",
+    "original_sha256": "487ddd63d9dd9fe2e26523cafe672a92842362108943d29bff1c6374be79a24f",
+    "slice_start_sec": 1.5,
+    "slice_dur_sec": 5.5,
+    "wav_sha256": "a90995c3236e0c2d3e4e773cef46686dacc0a611e4c866d0e97ed84a28950bfd"
+  },
+  {
+    "slug": "05_spring_peeper_frog",
+    "wav_file": "docs/audio/05_spring_peeper_frog.wav",
+    "source_title": "File:Pseudacris-crucifer-003.ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APseudacris-crucifer-003.ogg",
+    "license": "CC BY-SA 3.0",
+    "original_sha256": "6b9d8cc98f433b9421afe73b694aec80ceba998bc2f18c4692b35984a4036210",
+    "slice_start_sec": 87.0,
+    "slice_dur_sec": 5.5,
+    "wav_sha256": "0faa2fd7da83331f9f553c9596c372bbb6161cf175bfb26e5f9a41372a49bce7"
+  },
+  {
+    "slug": "06_pileated_gibbon",
+    "wav_file": "docs/audio/06_pileated_gibbon.wav",
+    "source_title": "File:Hylobates-pileatus-pileated-gibbon-calling-singing-1.oga",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHylobates-pileatus-pileated-gibbon-calling-singing-1.oga",
+    "license": "CC BY-SA 4.0",
+    "original_sha256": "0af7f351d35fe99473b722bbe390d77f4f0b4e7095ea908dead1463ad661d3a6",
+    "slice_start_sec": 61.0,
+    "slice_dur_sec": 5.5,
+    "wav_sha256": "1349df6876fcb9b16680101b607a62522c73a518a80043841249306bd313b708"
+  },
+  {
+    "slug": "07_nightingale",
+    "wav_file": "docs/audio/07_nightingale.wav",
+    "source_title": "File:Nightingale (Luscinia megarhynchos).ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANightingale%20%28Luscinia%20megarhynchos%29.ogg",
+    "license": "CC BY-SA 3.0",
+    "original_sha256": "4188239dbf70a1350dd871b93c5dcb7afadf2ca3ecb88930bfc06b7933abfedc",
+    "slice_start_sec": 0.5,
+    "slice_dur_sec": 5.5,
+    "wav_sha256": "50a12a0d1128541c5c5249b1684f969ac33b77523f2282fe3b691f8ea11b1246"
+  },
+  {
+    "slug": "08_sperm_whale_clicks",
+    "wav_file": "docs/audio/08_sperm_whale_clicks.wav",
+    "source_title": "File:Sperm Whale Normal Clicks.ogg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Sperm_Whale_Normal_Clicks.ogg",
+    "license": "Public domain",
+    "original_sha256": "9619ba0e5c17f794fb73fcabaaf13f2a0dac65c1526d3e8999f225905edf2e6c",
+    "slice_start_sec": 57.0,
+    "slice_dur_sec": 5.5,
+    "wav_sha256": "358c5da58c80cef29acad8f2e770409a1c07ef5df99401c9bf9f60a88f928386"
+  }
+]

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Music &amp; Light of Earth — Planetary Bioacoustic, Biophotonic &amp; Orphan-Chart Atlas</title>
+<style>
+  :root {
+    --bg: #0b1020;
+    --panel: #121a2f;
+    --card: #17223d;
+    --border: #263659;
+    --text: #e6eefb;
+    --muted: #9eb0d0;
+    --accent: #38bdf8;
+    --green: #34d399;
+    --amber: #fbbf24;
+    --red: #f87171;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: radial-gradient(circle at top, #132142 0%, var(--bg) 55%);
+    color: var(--text);
+    line-height: 1.55;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 64px; }
+  header {
+    background: linear-gradient(135deg, #132245 0%, #101933 65%, #162a3e 100%);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 30px;
+    margin-bottom: 24px;
+  }
+  h1 { margin: 0 0 8px; font-size: 1.95rem; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 1.02rem; margin: 0 0 16px; }
+  .banner {
+    background: rgba(56, 189, 248, 0.11);
+    border-left: 4px solid var(--accent);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 0.98rem;
+  }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 12px;
+    margin: 20px 0 6px;
+  }
+  .kpi {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 13px 15px;
+  }
+  .kpi .val { font-size: 1.38rem; font-weight: 700; color: var(--accent); }
+  .kpi .lbl { font-size: 0.80rem; color: var(--muted); margin-top: 2px; }
+  section {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 10px; font-size: 1.32rem; color: #f8fafc; }
+  h3 { margin: 14px 0 6px; font-size: 1.02rem; color: var(--accent); }
+  p { margin: 0 0 12px; color: #d5e0f4; }
+  .fig-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #fff;
+  }
+  .audio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .audio-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .audio-card .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .audio-card .name { font-weight: 700; font-size: 1.02rem; color: #ffffff; }
+  .badge {
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16);
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .badge.warn { background: rgba(248, 113, 113, 0.18); color: #fca5a5; }
+  .badge.ok { background: rgba(52, 211, 153, 0.18); color: #6ee7b7; }
+  .sci { font-style: italic; font-size: 0.85rem; color: var(--muted); }
+  .meta { font-size: 0.80rem; color: #c4d3ec; }
+  audio { width: 100%; height: 34px; margin-top: 2px; }
+  .credit { font-size: 0.74rem; color: var(--muted); }
+  .credit a { color: var(--accent); text-decoration: none; }
+  .credit a:hover { text-decoration: underline; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
+  .info-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 15px 16px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 0.87rem; margin-top: 10px; }
+  th, td { border: 1px solid var(--border); padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: #192646; color: #f8fafc; }
+  td { background: #121c34; color: #dbe6fa; }
+  .cta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .cta-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 13px 15px;
+  }
+  .cta-card strong { color: #f8fafc; display: block; margin-bottom: 4px; }
+  .cta-card small { color: var(--muted); display: block; margin-bottom: 6px; font-size: 0.78rem; }
+  .cta-card p { font-size: 0.85rem; margin: 0 0 6px; }
+  footer { color: var(--muted); font-size: 0.82rem; text-align: center; padding-top: 10px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>The Music &amp; Light of Earth</h1>
+    <p class="subtitle">Planetary Bioacoustic, Biophotonic &amp; Deep-Time Orphan-Chart Atlas (<code>S = 0</code> Audit &bull; Generality, Not Universality)</p>
+    <div class="banner">
+      <strong>The Anthropocene does not have to end in one flat dense shared prior.</strong>
+      Communication is a general planetary medium across sound, vibration, chemistry, and light—not a single universal manifold.
+      Preserving local pastiche and local variance across human craft, language, ecosystems, and living signaling channels is profitable, kind, and informationally sound.
+    </div>
+    <div class="kpi-row">
+      <div class="kpi"><div class="val">23 / 28</div><div class="lbl">Real wild species pairs &lt; 0.20 spectral overlap (median cos = 0.059)</div></div>
+      <div class="kpi"><div class="val">up to 95.1%</div><div class="lbl">Biological energy erased into ker(&Pi;) by 300–3,400 Hz speech filter</div></div>
+      <div class="kpi"><div class="val">0.000 / 0.0%</div><div class="lbl">475 vs 705 nm overlap &bull; RGB capture of Stokes S1–S3 polarization</div></div>
+      <div class="kpi"><div class="val">93.8% &rarr; 4.7%</div><div class="lbl">Orphan-chart error (Bee Orchid DPI) without vs with paired archive</div></div>
+      <div class="kpi"><div class="val">Toggle-OFF = 0.0</div><div class="lbl">Exact passthrough &bull; CARE / AIATSIS / ICIP refusal = 0 bits</div></div>
+    </div>
+  </header>
+
+  <section class="fig-box">
+    <h2>1. Six-Panel Quantitative Audit (MOE-T1 through MOE-T4)</h2>
+    <p>Computed offline from 8 SHA-256-pinned open-license wildlife recordings (<code>44.1 kHz</code> mono), published marine/terrestrial biophotonic and Stokes-polarization physics, and Shannon's Data Processing Inequality for deep-time orphan local charts.</p>
+    <img src="music_of_earth_proof.png" alt="Six-panel empirical proof of planetary acoustic niches, speech-band erasure, bioluminescent channels, firefly flash diphthongs, and deep-time orphan charts">
+  </section>
+
+  <section>
+    <h2>2. Listen to the Real Wild Recordings (8 Open-License Clips Across 6 Acoustic Clades)</h2>
+    <p>Every clip below is an unmodified <code>5.5 s</code> active slice of a real open-license Wikimedia Commons recording. Notice how flat <code>300–3,400 Hz</code> human speech filters erase <strong>50.8%</strong> of Humpback Whale, <strong>82.5%</strong> of Hermit Thrush, and <strong>95.1%</strong> of Sperm Whale energy—while honest <code>S = 0</code> scrubbing catches <code>79.9%</code> sub-80 Hz wind/mic rumble on the Nightingale field recording (true biological loss: <code>5.7%</code>).</p>
+    <div class="audio-grid">
+      <div class="audio-card">
+        <div class="top"><span class="name">01. Gray Wolf</span><span class="badge ok">ker = 1.0%</span></div>
+        <div class="sci">Canis lupus &bull; Terrestrial Mammal</div>
+        <audio controls preload="none" src="audio/01_wolf_howl.wav"></audio>
+        <div class="meta">Peak <strong>355 Hz</strong> (366–1,163 Hz). Harmonic vocal-tract howl &amp; pack contour coordination (Harrington &amp; Mech; Root-Gutteridge; Kershenbaum).</div>
+        <div class="credit">Source: <a href="https://commons.wikimedia.org/wiki/File%3AWolf%20howls.ogg" target="_blank" rel="noopener">Wikimedia Commons</a> (Public domain)</div>
+      </div>
+
+      <div class="audio-card">
+        <div class="top"><span class="name">02. Mediterranean Cicada</span><span class="badge warn">ker = 25.7%</span></div>
+        <div class="sci">Cicada orni &bull; Insect (Hemiptera)</div>
+        <audio controls preload="none" src="audio/02_cicada_orni.wav"></audio>
+        <div class="meta">Peak <strong>3,973 Hz</strong> (1,841–3,951 Hz). Ribbed tymbal buckling + abdominal Helmholtz resonator (Fonseca; Bennet-Clark &amp; Young; Sueur).</div>
+        <div class="credit">Source: <a href="https://commons.wikimedia.org/wiki/File%3ACicada%20orni%20%28Singing%29.ogg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY-SA 2.5)</div>
+      </div>
+
+      <div class="audio-card">
+        <div class="top"><span class="name">03. Humpback Whale</span><span class="badge warn">ker = 50.8%</span></div>
+        <div class="sci">Megaptera novaeangliae &bull; Baleen Whale</div>
+        <audio controls preload="none" src="audio/03_humpback_whale.wav"></audio>
+        <div class="meta">Peak <strong>205 Hz</strong> (205–2,993 Hz). Hierarchical ocean-basin cultural song revolutions (Payne &amp; McVay 1971; Garland et al. 2011; Elemans et al. 2024).</div>
+        <div class="credit">Source: <a href="https://commons.wikimedia.org/wiki/File%3AHumpbackwhale2.ogg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC0)</div>
+      </div>
+
+      <div class="audio-card">
+        <div class="top"><span class="name">04. Hermit Thrush</span><span class="badge warn">ker = 82.5%</span></div>
+        <div class="sci">Catharus guttatus &bull; Songbird</div>
+        <audio controls preload="none" src="audio/04_hermit_thrush.wav"></audio>
+        <div class="meta">Peak <strong>3,854 Hz</strong> (1,680–4,533 Hz). Two-voice syrinx phrases obeying small-integer harmonic ratios (Greenewalt 1968; Doolittle &amp; Fitch 2014 <em>PNAS</em>).</div>
+        <div class="credit">Source: <a href="https://commons.wikimedia.org/wiki/File%3ACatharus%20guttatus%20-%20Hermit%20Thrush%20XC130244.ogg" target="_blank" rel="noopener">Wikimedia Commons / Xeno-canto</a> (CC BY-SA 3.0)</div>
+      </div>
+
+      <div class="audio-card">
+        <div class="top"><span class="name">05. Spring Peeper Frog</span><span class="badge ok">ker = 0.1%</span></div>
+        <div class="sci">Pseudacris crucifer &bull; Amphibian</div>
+        <audio controls preload="none" src="audio/05_spring_peeper_frog.wav"></audio>
+        <div class="meta">Peak <strong>2,896 Hz</strong> (2,702–2,961 Hz). Narrowband vocal-sac nocturnal chorus partitioning (Gerhardt 1973/1994; Ryan 1985; Wells 2007).</div>
+        <div class="credit">Source: <a href="https://commons.wikimedia.org/wiki/File%3APseudacris-crucifer-003.ogg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY-SA 3.0)</div>
+      </div>
+
+      <div class="audio-card">
+        <div class="top"><span class="name">06. Pileated Gibbon</span><span class="badge ok">ker = 0.3%</span></div>
+        <div class="sci">Hylobates pileatus &bull; Primate</div>
+        <audio controls preload="none" src="audio/06_pileated_gibbon.wav"></audio>
+        <div class="meta">Peak <strong>829 Hz</strong> (818–1,475 Hz). Soprano formant-to-F0 resonance tuning &amp; territorial duets (Geissmann 2000; Koda et al. 2012).</div>
+        <div class="credit">Source: <a href="https://commons.wikimedia.org/wiki/File%3AHylobates-pileatus-pileated-gibbon-calling-singing-1.oga" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY-SA 4.0)</div>
+      </div>
+
+      <div class="audio-card">
+        <div class="top"><span class="name">07. Common Nightingale</span><span class="badge ok">ker = 5.7%*</span></div>
+        <div class="sci">Luscinia megarhynchos &bull; Songbird</div>
+        <audio controls preload="none" src="audio/07_nightingale.wav"></audio>
+        <div class="meta">Peak <strong>2,993 Hz</strong> (2,046–3,273 Hz). ~180–260 song-type repertoire sequencing (Marler; Todt &amp; Hultsch; Kipper). *79.9% sub-80 Hz outdoor wind rumble scrubbed cleanly.</div>
+        <div class="credit">Source: <a href="https://commons.wikimedia.org/wiki/File%3ANightingale%20%28Luscinia%20megarhynchos%29.ogg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY-SA 3.0)</div>
+      </div>
+
+      <div class="audio-card">
+        <div class="top"><span class="name">08. Sperm Whale</span><span class="badge warn">ker = 95.1%</span></div>
+        <div class="sci">Physeter macrocephalus &bull; Toothed Whale</div>
+        <audio controls preload="none" src="audio/08_sperm_whale_clicks.wav"></audio>
+        <div class="meta">Peak <strong>19,262 Hz</strong> (4,059–16,861 Hz). 2-pass spermaceti bent-horn IPI &amp; clan codas (M&oslash;hl; Gero; Madsen 2023; Sharma 2024). Even 16 kHz ASR loses 51.4%.</div>
+        <div class="credit">Source: <a href="https://commons.wikimedia.org/wiki/File:Sperm_Whale_Normal_Clicks.ogg" target="_blank" rel="noopener">Wikimedia Commons / NOAA</a> (Public domain)</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Clade 7: Bioluminescent &amp; Polarization Light Channels + Deep-Time Orphan Charts</h2>
+    <div class="grid-2">
+      <div class="info-box">
+        <h3>Bioluminescence &amp; Polarization (MOE-T3)</h3>
+        <p><strong>Ocean Bioluminescent Plankton (474 nm):</strong> Dinoflagellates (<em>Lingulodinium</em>, <em>Noctiluca</em>) emit ~100 ms shear-triggered flashes as a nocturnal "burglar alarm" exposing grazing copepods to visual fish predators (Burkenroad 1943; Hastings 1996; Latz &amp; Rohr 1999).</p>
+        <p><strong>Deep-Sea Pelagic Light (76% of macro-organisms):</strong> Across <code>350,536</code> MBARI ROV observations (0–4,000 m), 76% emit blue-green light (~475 nm; Martini &amp; Haddock 2017; Widder 2010). The stoplight loosejaw <em>Malacosteus niger</em> operates a private <strong>705 nm far-red searchlight</strong> (<code>cos = 0.000</code> with 475 nm; Partridge &amp; Douglas 1995).</p>
+        <p><strong>Fireflies ("Night Bugs", 562 nm):</strong> Sympatric <em>Photinus</em> species separate cleanly in flash-duration &times; reply-delay diphthongs (<em>P. pyralis</em> vs <em>P. marginellus</em> <code>cos = 0.000</code>), hijacked by predatory <em>Photuris</em> mimicry (<code>1.000</code> lock; Lloyd 1975) and swamped by ALAN LED glare (<code>cos = 0.771</code>).</p>
+        <p><strong>Stokes Polarization:</strong> Cuttlefish linear (<code>S1,S2</code>) and mantis-shrimp circular (<code>S3</code>) light signals project <strong>100.0% into ker(&Pi;<sub>RGB</sub>)</strong> on standard cameras (Hanlon; Chiou 2008; Marshall 2011).</p>
+      </div>
+      <div class="info-box">
+        <h3>Deep-Time Orphan Local Charts: "The Orchid Without Its Bee" (MOE-T4)</h3>
+        <p>In Northern Europe, the Bee Orchid (<em>Ophrys apifera</em>) still builds its velvet bee-mimic labellum and broadcasts a <code>&gt;14</code>-compound female solitary-bee sex pheromone blend (Darwin 1862; Schiestl et al. 1999 <em>Nature</em>) even where its paired Mediterranean <em>Eucera</em> bee is absent—a living local chart transmitting into an empty channel.</p>
+        <p>The same mathematical boundary governs vanished bird song tutors (<em>Regent Honeyeater</em>, Crates et al. 2021), Pleistocene megafaunal fruits (Janzen &amp; Martin 1982), and endangered human languages: once living receivers vanish without a context-paired archive, Shannon's Data Processing Inequality gives <code>I(S; Z) &le; I(S; Y) = 0</code> (<strong>93.8%</strong> identification error at <code>K = 16</code> vs <strong>4.7%</strong> with a 95% paired archive).</p>
+        <p><strong>Geertz Attribution Note:</strong> Even Clifford Geertz's canonical <em>"Deep Play"</em> (1972/1973) framed Balinese fighting cocks strictly as a human exosomatic status mirror rather than autonomous avian signaling—a human-centered blind spot later opened to living non-human communities by multispecies ethnography (Kirksey &amp; Helmreich 2010; Kohn 2013).</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Unified Global Call for Non-Moralizing Stewardship of Local Context (MOE-T5)</h2>
+    <p>Variety is the spice of life, and entropy is cruel enough. Stewarding local context across human variance and all life requires <strong>zero moralizing</strong>—it is efficient capitalism (Arrow &amp; Fisher 1974 quasi-option value; Weitzman 1992/1998 diversity economics; Pigou 1920; Ostrom 1990) balanced honestly against the hard historical record before writing:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Regime</th>
+          <th>Productive Surplus &amp; Civilization</th>
+          <th>Local Context &amp; Heavy-Tail Option Value</th>
+          <th>Verdict</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Zero Farms / Zero Tech / Zero Bounded Enclosures</strong></td>
+          <td>Collapses toward pre-literate scarcity, famine, and violent bottlenecks documented in the archaeological and genetic record before writing (Karmin et al. 2015; Zeng et al. 2018).</td>
+          <td>Unrecorded; entropy and extinction run unbuffered.</td>
+          <td><strong>Unacceptable</strong> — productive farms, tech, and taxed enclosures are essential.</td>
+        </tr>
+        <tr>
+          <td><strong>Unpriced Flattening Monopoly</strong></td>
+          <td>Short-run rent captured by a small group via flat standards (English-only tokenizers, narrowband audio, RGB-only vision, monoculture clear-cutting).</td>
+          <td>Irreversibly erases heavy-tail unicorns (GFP/luciferase, forest pharmacology, local dialects &amp; crafts). <em>Flatten the Amazon and you will never find it.</em></td>
+          <td><strong>Inefficient capitalism</strong> — destroys unboundedly high market &amp; human option value.</td>
+        </tr>
+        <tr>
+          <td><strong>Externality-Priced Civilization + Open Local-Chart Stewardship</strong></td>
+          <td>Farms, technology, and bounded enclosures that pay full taxes and externalities.</td>
+          <td>Lightweight (<code>~25 KB</code>) open local charts preserve human pastiche and living biodiversity under <code>CARE / OCAP / AIATSIS / ICIP</code> custody (refusal = 0 bits).</td>
+          <td><strong>Pareto-efficient</strong> — profitable, kind, and informationally sound.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cta-grid">
+      <div class="cta-card"><strong>1. Entomologists &amp; Biotremologists</strong><small>Bennet-Clark, Sueur, Cocroft, Rodr&iacute;guez, R&ouml;mer, Montealegre-Z, Barbero, Czaczkes</small><p>Pair laser-vibrometer stem tracks (&gt;150,000 species invisible to air mics) &amp; &ge;192 kHz ultrasound with host plant and temperature.</p></div>
+      <div class="cta-card"><strong>2. Mammalogists &amp; Primatologists</strong><small>Payne, Poole, Kershenbaum, Geissmann, Koda, Briefer, Lingle, McComb, Farag&oacute;</small><p>Full-band (5 Hz–40 kHz) individual-ID &amp; social-context calls capturing wolf dialects, gibbon duets, and 14–35 Hz elephant infrasound.</p></div>
+      <div class="cta-card"><strong>3. Ornithologists &amp; Avian Bioacousticians</strong><small>Marler, Greenewalt, Catchpole &amp; Slater, Todt &amp; Hultsch, Doolittle &amp; Fitch, Crates</small><p>Preserve two-voice syrinx physics paired with regional tutor lineages before endangered song cultures collapse.</p></div>
+      <div class="cta-card"><strong>4. Marine Bioacousticians &amp; Cetologists</strong><small>Payne &amp; McVay, M&oslash;hl, Madsen, Gordon, Zimmer, Garland, Gero, Tyack, Au, Ladich</small><p>Broadband (10 Hz–100 kHz) hydrophones paired with whale clan lineage, depth, and shipping-noise baselines.</p></div>
+      <div class="cta-card"><strong>5. Herpetologists</strong><small>Ryan, Gerhardt, Wells, Narins, Vergne</small><p>Temperature-stamped wetland chorus arrays capturing amphibian spectral/temporal niche partitioning and crocodilian infrasound.</p></div>
+      <div class="cta-card"><strong>6. Photobiologists &amp; Optical Ecologists</strong><small>Lloyd, Buck, Lewis, Peleg, Hastings, Latz, Widder, Haddock, Johnsen, Partridge, Hanlon, Marshall</small><p>Calibrated spectral (380–780 nm), temporal flash-diphthong, ALAN glare, and full-Stokes polarimetric logs.</p></div>
+      <div class="cta-card"><strong>7. Soundscape Ecologists, Botanists, Luthiers, Anthropologists &amp; Stewards</strong><small>Krause, Darwin, Schiestl, Janzen, Woodhouse, Geertz, Kohn, Arrow &amp; Fisher, Weitzman, Ostrom</small><p>Context-paired pollinator/soundscape charts and local instrument acoustic cubes under strict <code>CARE / OCAP / AIATSIS / ICIP</code> consent (&ldquo;not this&rdquo; = 0 bits).</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <code>Atlas3DSS/music-of-earth-bioacoustic-atlas</code> &bull;
+    <a href="https://github.com/Atlas3DSS/music-of-earth-bioacoustic-atlas" target="_blank" rel="noopener">GitHub Repo &amp; Verifier</a> &bull;
+    <a href="https://atlas3dss.github.io/davincis-manifold-art-emporium/" target="_blank" rel="noopener">30-Instrument Human Acoustic Emporium</a> &bull;
+    <a href="https://atlas3dss.github.io/sparse-species-prior-charts/" target="_blank" rel="noopener">3,181-Call Mammal Prior Charts</a> &bull;
+    <code>certifies_zero_unknowns = false</code>
+  </footer>
+</div>
+</body>
+</html>
