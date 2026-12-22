@@ -65,7 +65,7 @@ We do **not** need moralizing to see why stewarding local context across human v
 | **2. Unpriced Flattening Monopoly** | Captures short-run rent for a small group via flat standards (English-only tokenizers, `300–3,400 Hz` narrowband front-ends, RGB-only cameras, unpriced acoustic/light pollution, monoculture flattening). | Irreversibly erases heavy-tail **unicorns** whose local option value approaches unboundedly high payoff (*Arrow & Fisher 1974*; *Weitzman 1992/1998*)—e.g., jellyfish GFP, marine luciferase, *Malacosteus* chlorophyll-sensitized far-red vision, rainforest pharmacology, regional instruments and dialects. **Flatten the Amazon and you will never find it.** | **Inefficient capitalism.** Trades permanent planetary option value for narrow enclosure rent. |
 | **3. Externality-Priced Civilization + Open Local-Chart Stewardship** | Productive farms, open technology, and bounded enclosures that pay full taxes and externalities (*Pigou 1920*; *Ostrom 1990*). | Preserves local pastiche and local variance through lightweight (`~25 KB`), inspectable open local charts across human craft, language, wildlife acoustics, bioluminescence, and pollinator webs under `CARE / OCAP / AIATSIS / ICIP` custody. | **Pareto-efficient stewardship.** Profitable, kind, and informationally sound. |
 
-### Seven Open Contribution Tracks (Assume Nothing — Make It Possible to Play & Preserve)
+### Seven Open Contribution Tracks (Play & Preserve)
 
 No outsider model can see every local niche from above. Rather than guessing or flattening from a central server, we publish open verification tools and invite domain researchers, luthiers, citizen naturalists, and communities to preserve their own local charts—or decline (`"not this"`), honored unconditionally:
 
